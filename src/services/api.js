@@ -68,7 +68,9 @@ export const RAZORPAY_KEY_ID = import.meta.env.VITE_RAZORPAY_KEY_ID ?? ''
 const commonConfig = {
   // Sends the HTTP-only JWT cookie to a different origin.
   withCredentials: true,
-  timeout: 20000,
+  // 120s: free Render services spin down when idle and can take over a
+  // minute (wake + Spring startup) to answer the first request.
+  timeout: 120000,
   headers: { 'Content-Type': 'application/json' },
 }
 
