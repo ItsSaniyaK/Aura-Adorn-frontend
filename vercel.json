@@ -5,6 +5,30 @@
   "installCommand": "npm ci",
   "rewrites": [
     {
+      "source": "/svc-user/:path*",
+      "destination": "https://user-service-wwv8.onrender.com/:path*"
+    },
+    {
+      "source": "/svc-auth/:path*",
+      "destination": "https://auth-service-z6z9.onrender.com/:path*"
+    },
+    {
+      "source": "/svc-product/:path*",
+      "destination": "https://product-service-6m4o.onrender.com/:path*"
+    },
+    {
+      "source": "/svc-cart/:path*",
+      "destination": "https://cart-service-48jy.onrender.com/:path*"
+    },
+    {
+      "source": "/svc-payment/:path*",
+      "destination": "https://payment-service-c3kh.onrender.com/:path*"
+    },
+    {
+      "source": "/svc-order/:path*",
+      "destination": "https://order-service-2yc1.onrender.com/:path*"
+    },
+    {
       "source": "/((?!assets/|.*\\..*).*)",
       "destination": "/index.html"
     }
